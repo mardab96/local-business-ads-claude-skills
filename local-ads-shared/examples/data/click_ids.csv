@@ -1,0 +1,88 @@
+lead_date,source,gclid,fbclid,booked_date,utm_source
+2026-07-20,google ads,g000,,2026-07-23,
+2026-07-22,google ads,g001,,,google
+2026-07-25,google ads,,,,google
+2026-07-27,google ads,g003,,2026-08-02,google
+2026-07-30,google ads,g004,,,google
+2026-08-01,google ads,,,,Google
+2026-08-04,google ads,g006,,2026-08-13,google
+2026-08-06,google ads,g007,,,google
+2026-08-09,google ads,g008,,,google
+2026-08-11,google ads,,,2026-08-15,google
+2026-08-14,google ads,,,,Google
+2026-08-16,google ads,g011,,,
+2026-08-19,google ads,,,2026-08-26,google
+2026-08-21,google ads,g013,,,google
+2026-08-24,google ads,g014,,,google
+2026-08-26,google ads,g015,,2026-09-05,Google
+2026-08-29,google ads,,,,google
+2026-08-31,google ads,g017,,,google
+2026-09-03,google ads,g018,,2026-09-08,google
+2026-09-05,google ads,,,,google
+2026-09-08,google ads,g020,,,Google
+2026-09-10,google ads,g021,,2026-09-18,google
+2026-09-13,google ads,g022,,,
+2026-09-15,google ads,,,,google
+2026-09-18,google ads,,,2026-09-21,google
+2026-09-20,google ads,g025,,,Google
+2026-09-23,google ads,,,,google
+2026-09-25,google ads,g027,,2026-10-01,google
+2026-09-28,google ads,g028,,,google
+2026-09-30,google ads,g029,,,google
+2026-10-03,google ads,,,2026-10-12,Google
+2026-10-05,google ads,g031,,,google
+2026-10-08,google ads,g032,,,google
+2026-10-10,google ads,,,2026-10-14,
+2026-10-13,google ads,g034,,,google
+2026-10-15,google ads,g035,,,Google
+2026-10-18,google ads,g036,,2026-10-25,google
+2026-10-20,google ads,,,,google
+2026-10-23,google ads,,,,google
+2026-10-25,google ads,g039,,2026-11-04,google
+2026-10-28,google ads,,,,Google
+2026-10-30,google ads,g041,,,google
+2026-11-02,google ads,g042,,2026-11-07,google
+2026-11-04,google ads,g043,,,google
+2026-11-07,google ads,,,,
+2026-08-01,meta,,f000,2026-08-05,meta
+2026-08-03,meta,,f001,,facebook
+2026-08-06,meta,,f002,,meta
+2026-08-09,meta,,f003,,facebook
+2026-08-12,meta,,f004,2026-08-20,meta
+2026-08-14,meta,,,,facebook
+2026-08-17,meta,,f006,,meta
+2026-08-20,meta,,f007,,facebook
+2026-08-23,meta,,f008,2026-08-29,meta
+2026-08-26,meta,,f009,,facebook
+2026-08-28,meta,,f010,,meta
+2026-08-31,meta,,f011,,facebook
+2026-09-03,meta,,f012,2026-09-07,meta
+2026-09-06,meta,,f013,,facebook
+2026-09-08,meta,,f014,,meta
+2026-09-11,meta,,f015,,facebook
+2026-09-14,meta,,f016,2026-09-22,meta
+2026-09-17,meta,,,,facebook
+2026-09-20,meta,,f018,,meta
+2026-09-22,meta,,f019,,facebook
+2026-09-25,meta,,f020,2026-10-01,meta
+2026-09-28,meta,,f021,,facebook
+2026-10-01,meta,,f022,,meta
+2026-10-03,meta,,f023,,facebook
+2026-10-06,meta,,f024,2026-10-10,meta
+2026-10-09,meta,,f025,,facebook
+2026-10-12,meta,,f026,,meta
+2026-10-15,meta,,f027,,facebook
+2026-10-17,meta,,f028,2026-10-25,meta
+2026-10-20,meta,,,,facebook
+2026-10-23,meta,,f030,,meta
+2026-10-26,meta,,f031,,facebook
+2026-10-28,meta,,f032,2026-11-03,meta
+2026-10-31,meta,,f033,,facebook
+2026-11-03,meta,,f034,,meta
+2026-11-06,meta,,f035,,facebook
+2026-10-01,direct,,,,(direct)
+2026-10-05,direct,,,,(direct)
+2026-10-09,direct,,,,(direct)
+2026-10-13,direct,,,,(direct)
+2026-10-17,direct,,,,(direct)
+2026-10-21,direct,,,,(direct)

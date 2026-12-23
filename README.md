@@ -1,5 +1,7 @@
 # Local Business Ads Claude Skills
 
+Full guide: [20 Free Claude Skills for Local Business Ads](https://adlume.co/blog/local-business-ads-claude-skills/) on the AdLume blog.
+
 Twenty Claude Skills for the most common problems of a local business that buys leads with Google Ads and Meta Ads:
 
 - Platforms count calls and form fills, but few become booked jobs.

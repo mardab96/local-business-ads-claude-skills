@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1] - 2026-12-23
+
+### Fixed
+
+- T17 and gate 7 of Scale Or Hold Decision treated Google Ads and Meta the same on learning. On Google Ads, budget, target and creative changes do not trigger the Learning status, and it never lasts more than 7 days ([Google](https://support.google.com/google-ads/answer/13020501)). On Meta, a significant edit restarts the learning phase ([Meta](https://www.facebook.com/business/help/316478108955072)). The 7-day wait after an edit stays, now named as this pack's own rule.
+
 ## [1.0.0] - 2026-11-17
 
 Initial release.

@@ -116,7 +116,7 @@ def main():
             if not name:
                 raise ValueError("a search_term cell is blank")
             entry = terms.setdefault(name, [0.0, 0.0, 0.0])
-            entry[0] += num(row["clicks"], dc)
+            entry[0] += num(row["clicks"], dc, count=True)
             entry[1] += num(row["spend"], dc)
             entry[2] += num(row["conversions"], dc)
     except (OSError, ValueError) as error:

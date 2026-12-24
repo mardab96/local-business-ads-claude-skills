@@ -58,7 +58,7 @@ def main():
             key = segment(row["segment"])
             seen.add(key)
             totals[key][0] += num(row["spend"], dc)
-            totals[key][1] += num(row["booked_jobs"], dc)
+            totals[key][1] += num(row["booked_jobs"], dc, count=True)
         if seen != {"brand", "non_brand"}:
             raise ValueError("the file needs both a brand and a non_brand segment")
     except (OSError, ValueError) as error:

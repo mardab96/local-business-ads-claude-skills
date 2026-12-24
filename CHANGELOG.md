@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.2] - 2026-12-24
+
+### Fixed
+
+- Scripts now stop instead of guessing when a count has a dot between thousands, such as `1.234` leads, and ask you to remove the dot. Before, they read 1.234 leads instead of 1234.
+
 ## [1.0.1] - 2026-12-23
 
 ### Fixed

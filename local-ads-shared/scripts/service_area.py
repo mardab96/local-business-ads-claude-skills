@@ -68,13 +68,13 @@ def main():
             groups[kind]["locations"].add(norm(name))
             groups[kind]["spend"] += spend
             for column in optional:
-                groups[kind][column] += num(row[column], dc) if row[column].strip() else 0.0
+                groups[kind][column] += num(row[column], dc, count=True) if row[column].strip() else 0.0
             if kind == "out_of_area":
                 entry = per_location.setdefault(name, {"spend": 0.0, "leads": 0.0, "booked_jobs": 0.0})
                 entry["spend"] += spend
                 for column in ("leads", "booked_jobs"):
                     if column in optional and row[column].strip():
-                        entry[column] += num(row[column], dc)
+                        entry[column] += num(row[column], dc, count=True)
     except (OSError, ValueError) as error:
         print("ERROR: needs_data:", error, file=sys.stderr)
         return 2

@@ -357,6 +357,18 @@ def reconcile_checks():
     path = temp_csv('source,platform_reported,crm_leads\nx,"1,000",800\n')
     code, out, _ = run("lead_reconcile.py", path)
     check("reconcile thousands comma parses", code == 0 and "x\t1000\t800\t1.25\twithin_band" in out, out)
+    for helper, text, *extra in (
+        ("lead_reconcile.py", "source,platform_reported,crm_leads\nx,1.620,941\n"),
+        ("lead_reconcile.py", "source,platform_reported,crm_leads\nx,941,1.620\n"),
+        ("search_terms.py", "search_term,clicks,spend,conversions\nplumber,1.120,980,9\n", "--target-cost-per-lead", "60"),
+        ("cost_per_job.py", "channel,spend,booked_jobs\nx,600,1.130\n"),
+        ("cost_per_job.py", "channel,spend,booked_jobs\nreferral,,1.130\nx,600,30\n", "--non-paid-channels", "referral"),
+        ("brand_split.py", "segment,spend,booked_jobs\nbrand,600,1.130\nnon_brand,600,900\n"),
+        ("schedule_answer.py", "bucket,spend,calls,answered\n06-08,300,1.200,900\n"),
+        ("meta_lead_quality.py", "form,spend,leads,spam_or_invalid,reached,booked_jobs\nx,2400,1.118,31,41,4\n"),
+    ):
+        code, out, err = run(helper, temp_csv(text), *extra)
+        check(f"{helper} stops on a count with a dot between thousands", code == 2 and "remove the dot" in err, out + err)
     path = temp_csv('source,platform_reported,crm_leads\ngoogle_ads,"117,83",96\n')
     code, out, _ = run("lead_reconcile.py", path, "--decimal-comma")
     check("reconcile --decimal-comma reads a fractional count", code == 0 and "google_ads\t117.83\t96\t1.23\twithin_band" in out, out)

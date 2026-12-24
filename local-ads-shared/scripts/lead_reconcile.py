@@ -37,8 +37,8 @@ def main():
         totals = {}
         for row in rows:
             entry = totals.setdefault(name_or_unattributed(row["source"]), [0.0, 0.0])
-            entry[0] += num(row["platform_reported"], dc)
-            entry[1] += num(row["crm_leads"], dc)
+            entry[0] += num(row["platform_reported"], dc, count=True)
+            entry[1] += num(row["crm_leads"], dc, count=True)
     except (OSError, ValueError) as error:
         print("ERROR: needs_data:", error, file=sys.stderr)
         return 2

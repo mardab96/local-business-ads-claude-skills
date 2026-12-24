@@ -104,11 +104,11 @@ def main():
                     raise ValueError("row %d: lead_date %s is after --as-of" % (index, lead_day.isoformat()))
                 if lead_day > cutoff:
                     immature_rows += 1
-                    immature_leads += num(row["leads"], dc)
+                    immature_leads += num(row["leads"], dc, count=True)
                     continue
             entry = stats.setdefault(pools.get(name, name), [0.0] * 5)
             for i, column in enumerate(["spend", "leads", "spam_or_invalid", "reached", "booked_jobs"]):
-                entry[i] += num(row[column], dc)
+                entry[i] += num(row[column], dc, count=column != "spend")
         if has_date and not stats:
             raise ValueError("every row is younger than the booking lag (T02), so no lead is old enough to judge")
         for name, (_, leads, spam, reached, booked) in stats.items():

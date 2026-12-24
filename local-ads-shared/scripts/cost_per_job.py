@@ -143,13 +143,13 @@ def main():
             name = name_or_unattributed(row["channel"])
             if squash(name) in skip or is_mixed(name):
                 target = mixed if is_mixed(name) and squash(name) not in skip else non_paid
-                target[name] = target.get(name, 0.0) + num(row["booked_jobs"], dc)
+                target[name] = target.get(name, 0.0) + num(row["booked_jobs"], dc, count=True)
                 if row["spend"].strip():
                     non_paid_spend[name] = non_paid_spend.get(name, 0.0) + num(row["spend"], dc)
                 continue
             entry = totals.setdefault(pools.get(name, name), [0.0, 0.0, 0.0])
             entry[0] += num(row["spend"], dc)
-            entry[1] += num(row["booked_jobs"], dc)
+            entry[1] += num(row["booked_jobs"], dc, count=True)
             if has_value:
                 if row["job_value"].strip():
                     entry[2] += num(row["job_value"], dc)

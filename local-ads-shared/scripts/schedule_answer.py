@@ -36,8 +36,8 @@ def main():
                 raise ValueError("row %d: bucket is blank" % index)
             entry = buckets.setdefault(name, [0.0, 0.0, 0.0])
             entry[0] += num(row["spend"], dc)
-            entry[1] += num(row["calls"], dc)
-            entry[2] += num(row["answered"], dc)
+            entry[1] += num(row["calls"], dc, count=True)
+            entry[2] += num(row["answered"], dc, count=True)
         for name, (_, calls, answered) in buckets.items():
             if answered > calls:
                 raise ValueError("bucket %s: answered is higher than calls" % name)
